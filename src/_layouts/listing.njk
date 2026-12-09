@@ -2,7 +2,12 @@
 layout: base.njk
 ---
 
-{% set listing = listingsData.listings | selectattr("id", "equalto", listingId) | first %}
+{% set listing = null %}
+{% for item in listingsData.listings %}
+  {% if item.id == listingId %}
+    {% set listing = item %}
+  {% endif %}
+{% endfor %}
 
 <script type="application/ld+json">
 {
