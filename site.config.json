@@ -1,0 +1,22 @@
+{
+  "siteName": "MobileVet Directory Demo",
+  "serviceName": "mobile veterinarian",
+  "servicePlural": "mobile veterinarians",
+  "domain": "https://yourdomain.com",
+  "basePath": "/directory-template",
+  "description": "Find trusted mobile veterinarians in your area. Browse our directory of mobile vet services across the United States.",
+  "contactEmail": "contact@example.com",
+  "formSubmitProvider": "formsubmit",
+  "formSubmitUrl": "https://formsubmit.co/",
+  "colors": {
+    "primary": "#2563eb",
+    "primaryDark": "#1e40af",
+    "secondary": "#059669",
+    "text": "#1f2937",
+    "textLight": "#6b7280",
+    "background": "#ffffff",
+    "backgroundAlt": "#f9fafb",
+    "border": "#e5e7eb"
+  },
+  "isDemo": true
+}
