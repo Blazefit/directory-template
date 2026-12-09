@@ -1,0 +1,21 @@
+{
+  "name": "local-business-directory-template",
+  "version": "1.0.0",
+  "description": "Reusable static template for US niche local-business directory websites",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "npx @11ty/eleventy --serve",
+    "clean": "rm -rf _site"
+  },
+  "keywords": [
+    "directory",
+    "local-business",
+    "static-site"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "playwright": "^1.65.2"
+  }
+}
