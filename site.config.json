@@ -1,22 +1,241 @@
 {
   "siteName": "MobileVet Directory Demo",
+  "brand": {
+    "name": "MobileVet",
+    "accent": "Demo"
+  },
   "serviceName": "mobile veterinarian",
   "servicePlural": "mobile veterinarians",
+  "niche": "mobile veterinary care",
   "domain": "https://blazefit.github.io",
   "basePath": "/directory-template",
-  "description": "Find trusted mobile veterinarians in your area. Browse our directory of mobile vet services across the United States.",
+  "description": "Demo directory of mobile veterinarians. Browse sample listings for wellness visits, vaccinations and other house-call veterinary services.",
   "contactEmail": "contact@example.com",
-  "formSubmitProvider": "formsubmit",
-  "formSubmitUrl": "https://formsubmit.co/",
+  "forms": {
+    "provider": "web3forms",
+    "endpoint": "https://api.web3forms.com/submit",
+    "accessKey": "719c7f75-b1b1-4771-a58f-59326b61bd06",
+    "fromName": "blazefit.github.io/directory-template",
+    "subjects": {
+      "featured": "blazefit.github.io/directory-template: new featured request",
+      "claim": "blazefit.github.io/directory-template: listing claim",
+      "listing": "blazefit.github.io/directory-template: new listing request"
+    }
+  },
+  "serviceTypes": [
+    "Wellness exams",
+    "Vaccinations",
+    "Emergency care",
+    "House calls"
+  ],
+  "primaryService": "wellness exams",
+  "services": [
+    {
+      "name": "Wellness exams",
+      "match": "wellness exams",
+      "footer": true
+    },
+    {
+      "name": "Wellness visits",
+      "match": "wellness visits"
+    },
+    {
+      "name": "Wellness care",
+      "match": "wellness care"
+    },
+    {
+      "name": "Vaccinations",
+      "match": "vaccinations",
+      "footer": true
+    },
+    {
+      "name": "Emergency care",
+      "match": "emergency care"
+    },
+    {
+      "name": "Emergency services",
+      "match": "emergency services"
+    },
+    {
+      "name": "House calls",
+      "match": "house calls",
+      "footer": true
+    },
+    {
+      "name": "Preventive care",
+      "match": "preventive care"
+    }
+  ],
+  "sources": {
+    "demo data": {
+      "label": "Demo data",
+      "profileLabel": "Demo data"
+    }
+  },
   "colors": {
-    "primary": "#2563eb",
-    "primaryDark": "#1e40af",
-    "secondary": "#059669",
-    "text": "#1f2937",
-    "textLight": "#6b7280",
-    "background": "#ffffff",
-    "backgroundAlt": "#f9fafb",
-    "border": "#e5e7eb"
+    "ink": "#1e3a8a",
+    "night": "#172554",
+    "body": "#334155",
+    "muted": "#475569",
+    "action": "#2563eb",
+    "action-dark": "#1d4ed8",
+    "accent-soft": "#bfdbfe",
+    "action-tint": "#eff6ff",
+    "tint": "#f8fafc",
+    "edge": "#e2e8f0",
+    "line": "#cbd5e1",
+    "highlight": "#059669",
+    "highlight-hover": "#10b981",
+    "cover-ink": "23 37 84"
+  },
+  "copy": {
+    "heroKicker": "Free directory",
+    "heroTitle": "Find a mobile vet",
+    "heroAccent": "near you.",
+    "heroLede": "This is a demo directory. Sample listings show how a mobile-vet search, profile and featured placement look.",
+    "searchPlaceholder": "Enter a city, ZIP code or business",
+    "searchButton": "Search",
+    "contractorNoun": "practice",
+    "contractorPlural": "practices",
+    "tradeLabel": "mobile veterinarians",
+    "tradeLabelSingular": "mobile veterinarian",
+    "stateOwnerTitle": "Mobile veterinarian in {state}?",
+    "stateOwnerText": "Find your listing or explore paid placement in the cities you serve.",
+    "previewIntro": "Showcase your mobile veterinary practice and the communities you serve.",
+    "previewName": "Your Company Name",
+    "previewInitials": "YC",
+    "previewNote": "Illustrative advertising preview. Photograph shown for demonstration purposes.",
+    "advertiseBenefits": [
+      {
+        "icon": "search",
+        "title": "Reach a specialized audience",
+        "text": "Your practice appears alongside searches for mobile veterinary care."
+      },
+      {
+        "icon": "phone",
+        "title": "Keep customer relationships direct",
+        "text": "People can call your business or visit your website without submitting a referral form."
+      },
+      {
+        "icon": "image",
+        "title": "Showcase your work",
+        "text": "Use your own project photograph, logo and introduction to distinguish your business."
+      },
+      {
+        "icon": "pin",
+        "title": "Choose your market",
+        "text": "Request placement in the eligible locations where your business operates."
+      }
+    ],
+    "pricingSteps": [
+      {
+        "title": "Request your options",
+        "text": "Tell us which city you want to advertise in."
+      },
+      {
+        "title": "Review your placement",
+        "text": "We\u2019ll email you availability, pricing and placement details."
+      },
+      {
+        "title": "Decide whether to proceed",
+        "text": "Review the offer before committing to anything."
+      }
+    ],
+    "standardIncludesTitle": "Included with every standard listing",
+    "standardIncludes": [
+      "Business name and location",
+      "Published services",
+      "Direct contact information",
+      "Free listing corrections"
+    ],
+    "featuredIncludesTitle": "Featured placement also includes",
+    "featuredIncludes": [
+      "Priority within eligible results",
+      "Project photograph and logo",
+      "Business introduction",
+      "Highlighted presentation"
+    ],
+    "stateHeading": "Mobile veterinarians in {state}",
+    "cityHeading": "Mobile vets in {city}, {st}",
+    "primaryGroupHeading": "Wellness exam listings",
+    "relatedGroupHeading": "Other mobile vet listings",
+    "relatedGroupNote": "These listings name other services. Contact the practice to confirm whether it offers wellness exams.",
+    "noPrimaryGroupNote": "None of these listings name wellness exams. Contact the practice to confirm what it offers.",
+    "otherServices": "other veterinary services",
+    "servicesPlaceholder": "e.g. Wellness exams, vaccinations, house calls",
+    "footerTagline": "A demo directory of mobile veterinarians.",
+    "disclosure": "{site} is an independent directory. Featured listings are paid placements. We do not perform the work or guarantee qualifications.",
+    "sourcesIntro": "These listings are demo data, not a live directory of veterinary practices.",
+    "profileQuestions": [
+      "Do you offer house calls in my neighborhood?",
+      "Which services are available at home?",
+      "What should I have ready for the visit?"
+    ],
+    "salesKicker": "Demo of featured placement",
+    "salesTitle": "Show how a practice could be featured.",
+    "salesLede": "This page demonstrates paid placement for a directory. It is sample content, not a live offer.",
+    "salesBenefits": [
+      "See a featured card above a standard listing.",
+      "Preview a logo and project photo on this device.",
+      "Send a demo pricing request through the form."
+    ],
+    "bannerKicker": "For the demo",
+    "bannerTitle": "See how a practice could appear above standard listings.",
+    "bannerText": "The listings on this site are sample data. Claim and featured forms are wired for demonstration.",
+    "hireChecklist": [
+      "Confirm the practice serves your address.",
+      "Ask which services are available at home.",
+      "Ask what the visit includes before you book."
+    ],
+    "faq": [
+      {
+        "q": "Is this a real directory?",
+        "a": "No. The listings are demo data so you can preview the design, search and forms."
+      },
+      {
+        "q": "How do I compare practices?",
+        "a": "On a live directory you would call the practice and compare the same services. These profiles are samples."
+      },
+      {
+        "q": "How can I check a license?",
+        "a": "On a live site, ask the practice for its license number and check it with your state veterinary board."
+      },
+      {
+        "q": "Does paying for placement affect listings?",
+        "a": "A paid placement is labeled Featured and changes visibility only. This demo has no paid placements."
+      }
+    ],
+    "featuredFaq": [
+      {
+        "q": "How much does featured placement cost?",
+        "a": "Request pricing for your city and we\u2019ll email you the current options before you make a decision. Submitting a request does not create a purchase."
+      },
+      {
+        "q": "Where will my business appear?",
+        "a": "Above standard listings within the relevant service group on eligible city pages, in a labeled Featured section on eligible state pages, and above standard results when your business matches a site search. Your placement agreement lists the pages included. Every placement is labeled Featured."
+      },
+      {
+        "q": "Can people contact me directly?",
+        "a": "Yes. They can call your listed business number or visit your website directly. We don\u2019t sit between you and the customer."
+      },
+      {
+        "q": "How long does a placement last?",
+        "a": "The placement agreement lists the term, the pages included and how to cancel. Request pricing and we\u2019ll send the current terms."
+      },
+      {
+        "q": "What can I include?",
+        "a": "Your logo, a project photograph, a short introduction and the services you want shown. You confirm the details before anything is published."
+      },
+      {
+        "q": "How can I measure results?",
+        "a": "Featured businesses will receive a placement report covering listing views, profile visits, phone clicks and website clicks once that reporting is in place. The site does not show traffic figures today."
+      }
+    ]
+  },
+  "marketActivity": {
+    "enabled": false,
+    "reportingPeriod": "",
+    "markets": {}
   },
   "isDemo": true
 }
