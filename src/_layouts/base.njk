@@ -52,7 +52,7 @@
   <div class="wrap bar">
     <a href="{{ '/' | url }}" class="brand"><span class="mark" aria-hidden="true"></span><span>{{ config.brand.name }} <b>{{ config.brand.accent }}</b></span></a>
     <nav aria-label="Main" class="desktop-links">
-      <a href="{{ '/#search' | url }}">Find contractors</a>
+      <a href="{{ '/#search' | url }}">Find {{ config.copy.tradeLabel }}</a>
       <a href="{{ '/#states' | url }}">Browse states</a>
       <a href="{{ '/#how' | url }}">How it works</a>
       <a href="{{ '/claim-listing/' | url }}" class="for-pros">Claim listing</a>
@@ -60,11 +60,11 @@
     <a href="{{ '#request' if bodyClass == 'featured' else ('/get-featured/' | url) }}" class="btn highlight head-cta">{{ icon('briefcase') | safe }}Get featured</a>
     <details class="mobile-nav"><summary aria-label="Navigation menu">{{ icon('menu') | safe }}{{ icon('close') | safe }}</summary>
       <nav aria-label="Mobile">
-        <a href="{{ '/#search' | url }}">Find contractors</a>
+        <a href="{{ '/#search' | url }}">Find {{ config.copy.tradeLabel }}</a>
         <a href="{{ '/#services' | url }}">Browse by service</a>
         <a href="{{ '/#states' | url }}">Browse by state</a>
         <a href="{{ '/#how' | url }}">How it works</a>
-        <div class="pro-links"><p class="kicker">For contractors</p>
+        <div class="pro-links"><p class="kicker">For businesses</p>
           <a href="{{ '/claim-listing/' | url }}">{{ icon('user') | safe }}Claim my listing</a>
           <a href="{{ '/get-featured/' | url }}">{{ icon('briefcase') | safe }}Get featured</a>
         </div>
@@ -81,12 +81,12 @@
   <div class="wrap">
     <div class="foot-top">
       <div><a href="{{ '/' | url }}" class="brand"><span class="mark" aria-hidden="true"></span><span>{{ config.brand.name }} <b>{{ config.brand.accent }}</b></span></a><p>{{ config.copy.footerTagline }}</p></div>
-      <nav aria-label="Find contractors"><strong>Find contractors</strong>
+      <nav aria-label="Find {{ config.copy.tradeLabel }}"><strong>Find {{ config.copy.tradeLabel }}</strong>
         <a href="{{ '/#states' | url }}">Browse states</a>
         {% if topState %}<a href="{{ ('/' + topState.slug + '/') | url }}">{{ topState.name }} directory</a>{% endif %}
         {% for s in config.services | selectattr('footer') %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}">{{ s.name }}</a>{% endfor %}
       </nav>
-      <nav aria-label="For contractors"><strong>For contractors</strong>
+      <nav aria-label="For businesses"><strong>For businesses</strong>
         <a href="{{ '/claim-listing/' | url }}">Claim a listing</a>
         <a href="{{ '/claim-listing/#add' | url }}">Add a business</a>
         <a href="{{ '/get-featured/' | url }}">Get featured</a>
