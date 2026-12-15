@@ -129,16 +129,12 @@
     ],
     "pricingSteps": [
       {
-        "title": "Request your options",
-        "text": "Tell us which city you want to advertise in."
+        "title": "Send a question",
+        "text": "Use the form if you want to ask about featured placement."
       },
       {
-        "title": "Review your placement",
-        "text": "We\u2019ll email you availability, pricing and placement details."
-      },
-      {
-        "title": "Decide whether to proceed",
-        "text": "Review the offer before committing to anything."
+        "title": "We reply by email",
+        "text": "We answer your question. This form does not take payment."
       }
     ],
     "standardIncludesTitle": "Included with every standard listing",
@@ -148,12 +144,11 @@
       "Direct contact information",
       "Free listing corrections"
     ],
-    "featuredIncludesTitle": "Featured placement also includes",
+    "featuredIncludesTitle": "A featured listing includes",
     "featuredIncludes": [
-      "Priority within eligible results",
-      "Project photograph and logo",
-      "Business introduction",
-      "Highlighted presentation"
+      "Pinned to the top of the city page",
+      "Featured badge",
+      "Highlighted card"
     ],
     "stateHeading": "Mobile veterinarians in {state}",
     "cityHeading": "Mobile vets in {city}, {st}",
@@ -175,8 +170,8 @@
     "salesTitle": "Show how a practice could be featured.",
     "salesLede": "This page demonstrates paid placement for a directory. It is sample content, not a live offer.",
     "salesBenefits": [
-      "See a featured card above a standard listing.",
-      "Preview a logo and project photo on this device.",
+      "Pinned to the top of your city page, with a Featured badge and a highlighted card.",
+      "Labeled Featured · Paid placement.",
       "Send a demo pricing request through the form."
     ],
     "bannerKicker": "For the demo",
@@ -208,27 +203,23 @@
     "featuredFaq": [
       {
         "q": "How much does featured placement cost?",
-        "a": "Request pricing for your city and we\u2019ll email you the current options before you make a decision. Submitting a request does not create a purchase."
+        "a": "This directory does not take payment. A live site sets its own featured price."
       },
       {
         "q": "Where will my business appear?",
-        "a": "Above standard listings within the relevant service group on eligible city pages, in a labeled Featured section on eligible state pages, and above standard results when your business matches a site search. Your placement agreement lists the pages included. Every placement is labeled Featured."
+        "a": "A featured listing is pinned to the top of its city page, marked with a Featured badge, and shown on a highlighted card. In site search, featured listings are ordered ahead of standard listings. The badge says Featured · Paid placement."
       },
       {
         "q": "Can people contact me directly?",
-        "a": "Yes. They can call your listed business number or visit your website directly. We don\u2019t sit between you and the customer."
+        "a": "Yes. They can call your listed business number or visit your website directly. We don’t sit between you and the customer."
       },
       {
         "q": "How long does a placement last?",
-        "a": "The placement agreement lists the term, the pages included and how to cancel. Request pricing and we\u2019ll send the current terms."
+        "a": "A live directory sets the term. This directory does not take payment."
       },
       {
         "q": "What can I include?",
         "a": "Your logo, a project photograph, a short introduction and the services you want shown. You confirm the details before anything is published."
-      },
-      {
-        "q": "How can I measure results?",
-        "a": "Featured businesses will receive a placement report covering listing views, profile visits, phone clicks and website clicks once that reporting is in place. The site does not show traffic figures today."
       }
     ]
   },
@@ -237,5 +228,7 @@
     "reportingPeriod": "",
     "markets": {}
   },
-  "isDemo": true
+  "isDemo": true,
+  "featuredPrice": "",
+  "featuredPaymentUrl": ""
 }
