@@ -10,7 +10,7 @@ A reusable static site template for creating US niche local-business directory w
 - **Multiple Page Types**: Home, state pages, city pages, listing detail, about, 404
 - **Client-Side Search**: Fast search over a generated JSON index
 - **SEO Optimized**: JSON-LD structured data, sitemap.xml, robots.txt, meta tags
-- **Forms**: "Claim listing" and "Get featured" forms using FormSubmit.co (no backend needed)
+- **Forms**: Claim, Get Featured and new-listing forms using Web3Forms (no backend needed)
 - **Featured Listings**: Sort first with visible badges
 - **Responsive Design**: Mobile-first, accessible, clean design
 - **GitHub Pages Ready**: Automated deployment via GitHub Actions
@@ -57,8 +57,7 @@ Visit `http://localhost:8080` to view the site.
      "basePath": "",
      "description": "Find trusted mobile notaries in your area...",
      "contactEmail": "contact@yourdomain.com",
-     "formSubmitProvider": "formsubmit",
-     "formSubmitUrl": "https://formsubmit.co/",
+     "forms": { "provider": "web3forms", "endpoint": "https://api.web3forms.com/submit", "accessKey": "your-public-key", "fromName": "example.com", "subjects": { "featured": "example.com: new featured request", "claim": "example.com: listing claim", "listing": "example.com: new listing request" } },
      "colors": {
        "primary": "#2563eb",
        "primaryDark": "#1e40af",
@@ -150,16 +149,7 @@ For custom domain root:
 
 ### Form Submission
 
-The template uses FormSubmit.co by default (free, no account needed):
-
-1. Forms post to `formSubmitUrl` + `contactEmail`
-2. First submission requires email confirmation
-3. Submissions are forwarded to `contactEmail`
-
-Alternative: Use `mailto:` fallback by changing form action to:
-```html
-action="mailto:your@email.com"
-```
+Forms post to Web3Forms (`forms` in `site.config.json`): public access key, from-name, subject and a `botcheck` honeypot. The redirect is `domain` + `basePath` + `/thank-you/?type=featured|claim|listing`. This demo uses `https://blazefit.github.io/directory-template/`.
 
 ## Deployment
 
