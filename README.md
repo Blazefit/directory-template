@@ -67,6 +67,8 @@ Visit `http://localhost:8080` to view the site.
    }
    ```
 
+The build stops if `contactEmail` is empty, contains `PLACEHOLDER`, or is an `@example.com` address while `isDemo` is false. The demo site keeps `contact@example.com` with `isDemo` set to true.
+
 3. **Replace `listings.json` with your data** (see format below)
 
 4. **Build and deploy**:
