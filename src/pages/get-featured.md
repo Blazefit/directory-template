@@ -86,9 +86,10 @@ templateEngineOverride: njk
         <div class="field state-input"><label for="state">State</label>{{ stateSelect('state', 'State') | safe }}</div>
         <div class="field full"><label for="email">Business email</label><input type="email" id="email" name="email" required autocomplete="email" maxlength="254"></div>
         <div class="field full"><label for="phone">Phone <span>(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="32"></div>
+        <div class="field full"><label for="question">Your question</label><textarea id="question" name="question" rows="4" required maxlength="2000" placeholder="What would you like to know?"></textarea></div>
       </div>
       <button class="btn outline submit" type="submit">Send my question</button>
-      <p class="pricing-reassurance">This form does not charge you.</p>
+      <p class="pricing-reassurance">Sending a question does not purchase a listing.</p>
       {{ formFoot() | safe }}
     </form>
     <div class="pricing-next-steps">

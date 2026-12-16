@@ -260,7 +260,8 @@
 
     let displayed = 0;
     function renderBatch() {
-      const batch = matches.slice(displayed, displayed + 8);
+      const page = displayed === 0 && matches.length - 8 <= 2 ? matches.length : 8;
+      const batch = matches.slice(displayed, displayed + page);
       const previous = displayed;
       for (const entry of batch) {
         const item = one('#hit').content.cloneNode(true);
