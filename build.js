@@ -7,6 +7,12 @@ const { execSync } = require('child_process');
 console.log('Building directory site...\n');
 
 const config = JSON.parse(fs.readFileSync('site.config.json', 'utf8'));
+const contactEmail = String(config.contactEmail || '').trim();
+const placeholderEmail = !contactEmail || /placeholder/i.test(contactEmail) || (!config.isDemo && /@example\.(com|org|net)$/i.test(contactEmail));
+if (placeholderEmail) {
+  console.error('Refusing to build: contactEmail in site.config.json is missing or still a placeholder. Set a real address before publishing.');
+  process.exit(1);
+}
 const stateNames = require('./src/_data/stateNames.js');
 const listings = JSON.parse(fs.readFileSync('listings.json', 'utf8'));
 
