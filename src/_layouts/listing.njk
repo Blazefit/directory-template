@@ -172,7 +172,7 @@ bodyClass: listing
         {% if listing.website %}<div><dt>Website</dt><dd><a href="{{ listing.website }}" target="_blank" rel="noopener">{{ listing.website | displayUrl | truncate(48) }}</a></dd></div>{% endif %}
         {% if listing.hours %}<div><dt>Hours</dt><dd>{{ listing.hours }}</dd></div>{% endif %}
         {% if listing.license %}
-        <div><dt>License</dt><dd>{% if listing.license_source_url %}<a href="{{ listing.license_source_url }}" target="_blank" rel="noopener">{{ listing.license }}</a>{% else %}{{ listing.license }}{% endif %}{% if lookup %}<br><span class="small muted">Check its current status in the <a href="{{ lookup.url }}" target="_blank" rel="noopener">{{ lookup.label }}</a>.</span>{% endif %}</dd></div>
+        <div><dt>Published license numbers</dt><dd><div class="license-list">{% for number in listing.license.split(',') %}{% set trimmed = number | trim %}{% if trimmed %}<span class="license-number">{% if listing.license_source_url and listing.license.split(',') | length == 1 %}<a href="{{ listing.license_source_url }}" target="_blank" rel="noopener">{{ trimmed }}</a>{% else %}{{ trimmed }}{% endif %}</span>{% endif %}{% endfor %}</div>{% if lookup %}<p class="license-note small muted">Check the current status and scope of each number in the <a href="{{ lookup.url }}" target="_blank" rel="noopener">{{ lookup.label }}</a>. A published number is not a verification by {{ config.siteName }}.</p>{% endif %}</dd></div>
         {% else %}
         <div><dt>License</dt><dd>We don't have a license number for this business. Ask the contractor for one{% if lookup %} and check it in the <a href="{{ lookup.url }}" target="_blank" rel="noopener">{{ lookup.label }}</a>{% endif %}.</dd></div>
         {% endif %}

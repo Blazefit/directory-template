@@ -339,8 +339,8 @@ body:has(input:focus, textarea:focus, dialog[open]) .dock { display: none; }
 .featured-detail { margin: 0 0 1rem; }
 @media (min-width: 60rem) {
   .searching.located .search-layout { grid-template-columns: minmax(0, 1fr) 21.25rem; gap: 3rem; }
-  .state .service-filters:not([hidden]) { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .625rem; max-width: 62.5rem; }
-  .state .service-filters button { display: flex; align-items: center; justify-content: space-between; gap: .5rem; border-radius: .625rem; text-align: left; }
+  .state .service-filters:not([hidden]) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .625rem; max-width: 62.5rem; }
+  .state .service-filters button { display: grid; grid-template-columns: minmax(0, 1fr) max-content; align-items: center; gap: .75rem; border-radius: .625rem; text-align: left; }
 }
 @media (max-width: 40rem) {
   .why .placements { gap: 0; border: 1px solid var(--edge); border-radius: var(--radius); overflow: hidden; }
@@ -402,7 +402,7 @@ body:has(input:focus, textarea:focus, dialog[open]) .dock { display: none; }
 .service-filters button { min-height: 2.75rem; padding: .5rem .875rem; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-weight: 700; font-size: .9375rem; }
 .service-filters button:hover { border-color: var(--action); }
 .service-filters [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-.service-filters .count { font-weight: 400; color: var(--muted); margin-left: .125rem; }
+.service-filters .count { font-weight: 400; color: var(--muted); margin-left: .125rem; white-space: nowrap; overflow-wrap: normal; word-break: normal; font-variant-numeric: tabular-nums; flex-shrink: 0; }
 .service-filters [aria-pressed="true"] .count { color: #cfe1e6; }
 .alpha { display: flex; flex-wrap: wrap; gap: .25rem; margin-bottom: 1rem; }
 .alpha a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; border-radius: var(--radius-sm); font-weight: 700; text-decoration: none; background: var(--tint); }
@@ -531,7 +531,10 @@ fieldset + fieldset legend { padding-right: .875rem; }
   background: var(--paper);
   font-size: 1rem;
 }
-.field textarea { resize: vertical; }
+.field textarea { resize: vertical; min-height: 7.5rem; }
+.license-list { display: flex; flex-wrap: wrap; gap: .5rem; }
+.license-number { display: inline-flex; padding: .3rem .625rem; border-radius: .375rem; background: var(--action-tint); color: var(--action-dark); font-weight: 700; font-variant-numeric: tabular-nums; }
+.license-note { margin-top: .5rem; }
 .state-input input { text-transform: uppercase; }
 .field :is(input, textarea, select):focus { border-color: var(--action); }
 .field select { appearance: none; padding-right: 2.25rem; background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%); background-position: calc(100% - 1.15rem) 55%, calc(100% - .8rem) 55%; background-size: .35rem .35rem; background-repeat: no-repeat; text-overflow: ellipsis; }
